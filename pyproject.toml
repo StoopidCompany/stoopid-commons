@@ -10,8 +10,8 @@ dev = [
     "pytest-cov>=5",
     "jsonschema>=4.21",
     "ruff>=0.8",
-    "pyright>=1.1.380",
-    "diff-cover>=9",
+    "pyright>=1.1.411",
+    "diff-cover>=10.3.0",
 ]
 
 [tool.ruff]
